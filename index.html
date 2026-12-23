@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academic (Doom) Scroll – Support</title>
+<link rel="icon" href="favicon.svg">
+<style>
+:root { color-scheme: light dark; --bg:#f6f5f1; --surface:#fff; --text:#18181d; --muted:#5d5d68; --accent:#df3f45; --border:rgba(24,24,36,.1); }
+@media (prefers-color-scheme: dark) { :root { --bg:#0b0d13; --surface:#13161f; --text:#eef0f5; --muted:#a9aebd; --accent:#ff6359; --border:rgba(255,255,255,.08); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+header { display:flex; align-items:center; gap:14px; margin-bottom:28px; }
+header img { width:56px; height:56px; border-radius:14px; }
+header a { color:inherit; text-decoration:none; font: 700 22px/1.2 Georgia, "Iowan Old Style", serif; }
+h1, h2 { font-family: Georgia, "Iowan Old Style", serif; line-height:1.25; }
+h1 { font-size: 30px; margin: 0 0 8px; }
+h2 { font-size: 21px; margin-top: 32px; }
+a { color: var(--accent); }
+table { width:100%; border-collapse: collapse; font-size: 14.5px; display:block; overflow-x:auto; }
+th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--border); vertical-align: top; }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:20px 22px; margin:16px 0; }
+.muted { color: var(--muted); }
+footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<header><img src="icon-192.png" alt=""><a href="index.html">Academic (Doom) Scroll</a></header>
+
+<h1>Support</h1>
+<p class="muted">Doomscrolling, but for science. A swipeable feed of research papers for iOS, Android, macOS and Windows.</p>
+<div class="card">
+<h2>Contact</h2>
+<p>Questions, problems or ideas: <a href="https://github.com/doruktopcu/academic-doom-scroll/issues">open an issue on GitHub</a>. Issues are public, so please don't include personal details, passwords or API keys.</p>
+</div>
+<div class="card">
+<h2>Common questions</h2>
+<p><strong>Do I need an account?</strong> No. Everything works without signing up, and your library stays on your device.</p>
+<p><strong>The feed stopped loading.</strong> OpenAlex shares a small free daily quota per network. Add your own free OpenAlex key in <em>Settings → Data sources</em>; the in-app guide shows how.</p>
+<p><strong>How do I export my papers?</strong> Open <em>Library</em>, choose a folder, category or tag, and tap <em>BibTeX</em> or <em>RIS</em>.</p>
+<p><strong>How do I delete my data?</strong> Clear history in the Library, remove saved papers, or uninstall the app. Nothing is stored on our side.</p>
+</div>
+<p><a href="privacy.html">Privacy Policy</a></p>
+
+<footer><a href="index.html">Support</a> · <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
